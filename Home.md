@@ -7,11 +7,11 @@ This project is trying to:
 - easily create shape files for census tract/neighborhood level shape files so anyone can create a map with the census-level neighborhood boundaries shown
 - populate those maps with census data on household income by neighborhood and shade them so that the low income concentrated areas are visible
 - make these maps available in a way that you can then overlay any city's open dataset over the top of that, for example:
-** 311 city complaint responses
-* urban garden locations
-* public transport accessibility
-* walkability of streets, perception of safety and fast food outlet density
-* location of pawn shops and liquor outlets.
+     * 311 city complaint responses
+     * urban garden locations
+     * public transport accessibility
+     * walkability of streets, perception of safety and fast food outlet density
+     * location of pawn shops and liquor outlets.
 
 We are currently trying to create example maps for:
 - Pittsburgh
