@@ -1,11 +1,11 @@
 #U.S.
 
-*[Pittsburgh](http://www.pittsburghpa.gov/dcp/snap/)
-*[Pittsburgh shape files] (http://pittsburghpa.gov/dcp/gis/gis-data-new)
+* [Pittsburgh](http://www.pittsburghpa.gov/dcp/snap/)
+* [Pittsburgh shape files] (http://pittsburghpa.gov/dcp/gis/gis-data-new)
 
 #UK
-*[Bristol](https://opendata.bristol.gov.uk/browse)
+* [Bristol](https://opendata.bristol.gov.uk/browse)
 
 #Australia
-*[Darebin in Victoria](http://atlas.id.com.au/darebin#MapNo=10039&SexKey=4&datatype=1&themtype=1&topicAlias=low-income-households&year=2011)
-*[A lot of Australian cities](http://profile.id.com.au/)
+* [Darebin in Victoria](http://atlas.id.com.au/darebin#MapNo=10039&SexKey=4&datatype=1&themtype=1&topicAlias=low-income-households&year=2011)
+* [A lot of Australian cities](http://profile.id.com.au/)
