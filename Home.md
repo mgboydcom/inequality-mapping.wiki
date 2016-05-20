@@ -1,5 +1,5 @@
 # Mapping neighborhood disadvantage in US, UK and Australia
-This project aims to help communities easily map data from the census to show where socioeconomic disadvantage is concentrated in their city.
+> This project aims to help communities easily map data from the census to show where socioeconomic disadvantage is concentrated in their city.
 
 The idea is that these maps can be used as a base layer map that can then have other open data sets on top of it so you can quickly see if a city's resources are being distributed to those most in need, or whether the [inverse care law ](https://en.wikipedia.org/wiki/Inverse_care_law) is in effect. (_**Spoiler alert:**_ The inverse care law will be in effect.)
 
