@@ -1,12 +1,13 @@
-# Leaflet, OpenStreetMap
+## Leaflet, OpenStreetMap
 [Shapefiles details ](http://wiki.openstreetmap.org/wiki/Shapefiles)
 
-#CartoDB
+## CartoDB
 [CartoDB](cartodb.com)
 
-#GoogleMaps 
+## GoogleMaps 
 - can do shapefiles?
 
+## Open Data Portals
 The mapping tools inside open data portals:
 - OpenDataSoft
 - Socrata
