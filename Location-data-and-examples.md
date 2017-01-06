@@ -1,7 +1,8 @@
 #U.S.
 
 * [Pittsburgh](http://www.pittsburghpa.gov/dcp/snap/)
-* [Pittsburgh shape files] (http://pittsburghpa.gov/dcp/gis/gis-data-new)
+* [Pittsburgh shape files](http://pittsburghpa.gov/dcp/gis/gis-data-new)
+* [U.S. Census data](https://www.census.gov/geo/maps-data/data/tiger-data.html)
 
 #UK
 * [Bristol](https://opendata.bristol.gov.uk/browse)
