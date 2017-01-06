@@ -3,6 +3,7 @@
 * [Pittsburgh](http://www.pittsburghpa.gov/dcp/snap/)
 * [Pittsburgh shape files](http://pittsburghpa.gov/dcp/gis/gis-data-new)
 * [U.S. Census data](https://www.census.gov/geo/maps-data/data/tiger-data.html)
+* When created socioeconomic maps, add to: http://pghgis.pittsburghpa.opendata.arcgis.com/
 
 #UK
 * [Bristol](https://opendata.bristol.gov.uk/browse)
