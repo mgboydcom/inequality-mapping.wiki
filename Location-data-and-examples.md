@@ -5,6 +5,7 @@
 
 #UK
 * [Bristol](https://opendata.bristol.gov.uk/browse)
+* [UK Deprivation data](https://www.gov.uk/government/statistics/english-indices-of-deprivation-2015)
 
 #Australia
 * [Darebin in Victoria](http://atlas.id.com.au/darebin#MapNo=10039&SexKey=4&datatype=1&themtype=1&topicAlias=low-income-households&year=2011)
