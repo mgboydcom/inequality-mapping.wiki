@@ -1,5 +1,7 @@
 #U.S.
 
+* [U.S. Census shapefiles for each census tracts in each state](http://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2016&layergroup=Census+Tracts)
+
 * [Pittsburgh](http://www.pittsburghpa.gov/dcp/snap/)
 * [Pittsburgh shape files](http://pittsburghpa.gov/dcp/gis/gis-data-new)
 * [U.S. Census data](https://www.census.gov/geo/maps-data/data/tiger-data.html)
